@@ -1,0 +1,42 @@
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.exe
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.deps.json
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.runtimeconfig.json
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.dll
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.pdb
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.GeneratedMSBuildEditorConfig.editorconfig
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfoInputs.cache
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfo.cs
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.csproj.CoreCompileInputs.cache
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.dll
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\refint\webSpider2.dll
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.pdb
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.genruntimeconfig.cache
+W:\008. Computing\Student work\2023-2024\Y12\18ChittH\Programs\Web\webSpider2\webSpider2\obj\Debug\net7.0\ref\webSpider2.dll
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.exe
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.deps.json
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.runtimeconfig.json
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.dll
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.pdb
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfoInputs.cache
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfo.cs
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.csproj.CoreCompileInputs.cache
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.dll
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\refint\webSpider2.dll
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.pdb
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.genruntimeconfig.cache
+C:\Users\harry\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\ref\webSpider2.dll
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.exe
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.deps.json
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.runtimeconfig.json
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.dll
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\bin\Debug\net7.0\webSpider2.pdb
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfoInputs.cache
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.AssemblyInfo.cs
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.csproj.CoreCompileInputs.cache
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.dll
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\refint\webSpider2.dll
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.pdb
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\webSpider2.genruntimeconfig.cache
+C:\Users\somebody\OneDrive\Documents\CS A-Level\Y12\Web\webSpider2\webSpider2\obj\Debug\net7.0\ref\webSpider2.dll
